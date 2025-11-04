@@ -1,0 +1,15 @@
+C:\Users\Máximo\Documents\WorkSpace\Ejercicios Bootcamp\EjerciciosClase4\bin\Debug\net9.0\EjerciciosClase4.exe
+C:\Users\Máximo\Documents\WorkSpace\Ejercicios Bootcamp\EjerciciosClase4\bin\Debug\net9.0\EjerciciosClase4.deps.json
+C:\Users\Máximo\Documents\WorkSpace\Ejercicios Bootcamp\EjerciciosClase4\bin\Debug\net9.0\EjerciciosClase4.runtimeconfig.json
+C:\Users\Máximo\Documents\WorkSpace\Ejercicios Bootcamp\EjerciciosClase4\bin\Debug\net9.0\EjerciciosClase4.dll
+C:\Users\Máximo\Documents\WorkSpace\Ejercicios Bootcamp\EjerciciosClase4\bin\Debug\net9.0\EjerciciosClase4.pdb
+C:\Users\Máximo\Documents\WorkSpace\Ejercicios Bootcamp\EjerciciosClase4\obj\Debug\net9.0\EjerciciosClase4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Máximo\Documents\WorkSpace\Ejercicios Bootcamp\EjerciciosClase4\obj\Debug\net9.0\EjerciciosClase4.AssemblyInfoInputs.cache
+C:\Users\Máximo\Documents\WorkSpace\Ejercicios Bootcamp\EjerciciosClase4\obj\Debug\net9.0\EjerciciosClase4.AssemblyInfo.cs
+C:\Users\Máximo\Documents\WorkSpace\Ejercicios Bootcamp\EjerciciosClase4\obj\Debug\net9.0\EjerciciosClase4.csproj.CoreCompileInputs.cache
+C:\Users\Máximo\Documents\WorkSpace\Ejercicios Bootcamp\EjerciciosClase4\obj\Debug\net9.0\EjerciciosClase4.sourcelink.json
+C:\Users\Máximo\Documents\WorkSpace\Ejercicios Bootcamp\EjerciciosClase4\obj\Debug\net9.0\EjerciciosClase4.dll
+C:\Users\Máximo\Documents\WorkSpace\Ejercicios Bootcamp\EjerciciosClase4\obj\Debug\net9.0\refint\EjerciciosClase4.dll
+C:\Users\Máximo\Documents\WorkSpace\Ejercicios Bootcamp\EjerciciosClase4\obj\Debug\net9.0\EjerciciosClase4.pdb
+C:\Users\Máximo\Documents\WorkSpace\Ejercicios Bootcamp\EjerciciosClase4\obj\Debug\net9.0\EjerciciosClase4.genruntimeconfig.cache
+C:\Users\Máximo\Documents\WorkSpace\Ejercicios Bootcamp\EjerciciosClase4\obj\Debug\net9.0\ref\EjerciciosClase4.dll

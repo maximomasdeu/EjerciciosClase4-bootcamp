@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Máximo\\Documents\\WorkSpace\\Ejercicios Bootcamp\\EjerciciosClase4\\EjerciciosClase4\\EjerciciosClase4.csproj": {}
+    "C:\\Users\\Máximo\\Documents\\WorkSpace\\Ejercicios Bootcamp\\EjerciciosClase4\\EjerciciosClase4.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Máximo\\Documents\\WorkSpace\\Ejercicios Bootcamp\\EjerciciosClase4\\EjerciciosClase4\\EjerciciosClase4.csproj": {
+    "C:\\Users\\Máximo\\Documents\\WorkSpace\\Ejercicios Bootcamp\\EjerciciosClase4\\EjerciciosClase4.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Máximo\\Documents\\WorkSpace\\Ejercicios Bootcamp\\EjerciciosClase4\\EjerciciosClase4\\EjerciciosClase4.csproj",
+        "projectUniqueName": "C:\\Users\\Máximo\\Documents\\WorkSpace\\Ejercicios Bootcamp\\EjerciciosClase4\\EjerciciosClase4.csproj",
         "projectName": "EjerciciosClase4",
-        "projectPath": "C:\\Users\\Máximo\\Documents\\WorkSpace\\Ejercicios Bootcamp\\EjerciciosClase4\\EjerciciosClase4\\EjerciciosClase4.csproj",
+        "projectPath": "C:\\Users\\Máximo\\Documents\\WorkSpace\\Ejercicios Bootcamp\\EjerciciosClase4\\EjerciciosClase4.csproj",
         "packagesPath": "C:\\Users\\Máximo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Máximo\\Documents\\WorkSpace\\Ejercicios Bootcamp\\EjerciciosClase4\\EjerciciosClase4\\obj\\",
+        "outputPath": "C:\\Users\\Máximo\\Documents\\WorkSpace\\Ejercicios Bootcamp\\EjerciciosClase4\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Máximo\\AppData\\Roaming\\NuGet\\NuGet.Config"
